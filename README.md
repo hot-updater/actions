@@ -1,7 +1,7 @@
 # Hot Updater GitHub Actions
 
 ```yaml
-- uses: hot-updater/actions/preview@v1.2.0
+- uses: hot-updater/actions/preview@v1.2.2
 ```
 
 [Pull request previews](https://hot-updater.dev/docs/guides/pull-request-previews)
